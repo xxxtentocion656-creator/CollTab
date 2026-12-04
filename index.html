@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>CollTab</title>
+    <script src="https://unpkg.com/cytoscape@3.28.1/dist/cytoscape.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🕸️ CollTab</div>
+        <div class="tools">
+            <button id="add-node-btn">➕ Узел</button>
+            <button id="add-edge-btn">🔗 Связь</button>
+            <button id="save-img-btn">📸 Скрин</button>
+            <button id="clear-btn">🗑 Очистить</button>
+        </div>
+    </header>
+
+    <div id="cy"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
